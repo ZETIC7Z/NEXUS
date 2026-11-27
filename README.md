@@ -421,3 +421,15 @@ See [LICENSE.md](LICENSE.md) for full terms.
 <p align="center">
   <strong>© 2026 NEXUS. All rights reserved.</strong>
 </p>
+
+---
+
+## ⭐ Star History
+
+<a href="https://star-history.com/#ZETIC7Z/NEXUS&Date">
+ <picture>
+   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/svg?repos=ZETIC7Z/NEXUS&type=Date&theme=dark" />
+   <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/svg?repos=ZETIC7Z/NEXUS&type=Date" />
+   <img alt="Star History Chart" src="https://api.star-history.com/svg?repos=ZETIC7Z/NEXUS&type=Date" />
+ </picture>
+</a>
